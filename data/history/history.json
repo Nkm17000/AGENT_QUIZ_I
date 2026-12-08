@@ -1,57 +1,57 @@
 {
   "version": 3,
   "counters": {
-    "smart_learning_lab_english_grammar_10000_questions_reshuffled.json": 1600,
-    "smart_learning_lab_general_science_10000_questions_reshuffled.json": 1580,
-    "smart_learning_lab_gk_10000_questions_reshuffled.json": 1570,
-    "smart_learning_lab_math_10000_questions_reshuffled.json": 1560,
-    "smart_learning_lab_reasoning_10000_questions_reshuffled.json": 1540,
-    "computer_science_10000_bilingual_ssc_cgl_reshuffled.json": 1430,
+    "smart_learning_lab_english_grammar_10000_questions_reshuffled.json": 1610,
+    "smart_learning_lab_general_science_10000_questions_reshuffled.json": 1590,
+    "smart_learning_lab_gk_10000_questions_reshuffled.json": 1580,
+    "smart_learning_lab_math_10000_questions_reshuffled.json": 1570,
+    "smart_learning_lab_reasoning_10000_questions_reshuffled.json": 1550,
+    "computer_science_10000_bilingual_ssc_cgl_reshuffled.json": 1440,
     "rajasthan_gk_10000_bilingual_ssc_cgl_reshuffled.json": 1420,
-    "smart_learning_lab_history_questions_reshuffled.json": 1540,
-    "smart_learning_lab_geography_questions_reshuffled.json": 1470,
-    "smart_learning_lab_polity_questions_reshuffled.json": 1450
+    "smart_learning_lab_history_questions_reshuffled.json": 1550,
+    "smart_learning_lab_geography_questions_reshuffled.json": 1480,
+    "smart_learning_lab_polity_questions_reshuffled.json": 1460
   },
   "last_run": {
     "smart_learning_lab_english_grammar_10000_questions_reshuffled.json": {
       "subject": "ENGLISH",
-      "quiz_number": 160,
-      "source_counter_after": 1600,
+      "quiz_number": 161,
+      "source_counter_after": 1610,
       "platform": "instagram",
       "questions": 10
     },
     "smart_learning_lab_general_science_10000_questions_reshuffled.json": {
       "subject": "GENERAL SCIENCE",
-      "quiz_number": 158,
-      "source_counter_after": 1580,
+      "quiz_number": 159,
+      "source_counter_after": 1590,
       "platform": "instagram",
       "questions": 10
     },
     "smart_learning_lab_gk_10000_questions_reshuffled.json": {
       "subject": "GK",
-      "quiz_number": 157,
-      "source_counter_after": 1570,
+      "quiz_number": 158,
+      "source_counter_after": 1580,
       "platform": "instagram",
       "questions": 10
     },
     "smart_learning_lab_math_10000_questions_reshuffled.json": {
       "subject": "MATH",
-      "quiz_number": 156,
-      "source_counter_after": 1560,
+      "quiz_number": 157,
+      "source_counter_after": 1570,
       "platform": "instagram",
       "questions": 10
     },
     "smart_learning_lab_reasoning_10000_questions_reshuffled.json": {
       "subject": "REASONING",
-      "quiz_number": 154,
-      "source_counter_after": 1540,
+      "quiz_number": 155,
+      "source_counter_after": 1550,
       "platform": "instagram",
       "questions": 10
     },
     "computer_science_10000_bilingual_ssc_cgl_reshuffled.json": {
       "subject": "COMPUTER SCIENCE",
-      "quiz_number": 143,
-      "source_counter_after": 1430,
+      "quiz_number": 144,
+      "source_counter_after": 1440,
       "platform": "instagram",
       "questions": 10
     },
@@ -64,22 +64,22 @@
     },
     "smart_learning_lab_history_questions_reshuffled.json": {
       "subject": "HISTORY",
-      "quiz_number": 154,
-      "source_counter_after": 1540,
+      "quiz_number": 155,
+      "source_counter_after": 1550,
       "platform": "instagram",
       "questions": 10
     },
     "smart_learning_lab_geography_questions_reshuffled.json": {
       "subject": "GEOGRAPHY",
-      "quiz_number": 147,
-      "source_counter_after": 1470,
+      "quiz_number": 148,
+      "source_counter_after": 1480,
       "platform": "instagram",
       "questions": 10
     },
     "smart_learning_lab_polity_questions_reshuffled.json": {
       "subject": "POLITY",
-      "quiz_number": 145,
-      "source_counter_after": 1450,
+      "quiz_number": 146,
+      "source_counter_after": 1460,
       "platform": "instagram",
       "questions": 10
     }
